@@ -14,51 +14,25 @@
 
 ---
 
-## 2. Action Item Status Review (20 min)
+## 2. Action Item Status Review (10 min)
 
-At the April 18 meeting, Justin Rogers and USAB made a set of concrete commitments with owners and timelines. This section checks in on each one. For each item, the ask is simple: what's the current status, and if it's blocked or delayed, what needs to happen next?
+Justin sent a written pre-meeting update on May 21 covering Action Items 1–6 and 14. Those are **not for live discussion** unless someone has a specific follow-up — full responses are in the linked issue docs and the [community summary](#). The only live item in this section is HPC Presentations.
 
-### Communication (Action Items 1–2)
+### ✓ Addressed in May 21 written update (no discussion needed)
 
-The community raised concerns about slow or unanswered responses to inquiries. Justin committed to triaging the USAB contact inbox daily and established a response SLA: acknowledge within 24 hours, full response within 48 hours. He also committed to developing FAQ pages for tournament directors and selection processes to reduce repetitive questions.
+- ~~**Communication (Action Items 1–2)**~~ — inbox SLA holding; Promoter FAQ + Visa FAQ drafted, awaiting approval. See [issue-communication-responsiveness.md](../issues/issue-communication-responsiveness.md)
+- ~~**Rankings Automation (Action Item 3)**~~ — two vendors presented; scope now full membership platform; 4–6 month target still general goal. See [issue-junior-ranking-update-delays.md](../issues/issue-junior-ranking-update-delays.md)
+- ~~**Event Scheduling (Action Item 4)**~~ — JN 2027 venue talks underway; new club-inclusive bid process in development; one-year-out goal unchanged. See [issue-advance-schedule-venue-publishing.md](../issues/issue-advance-schedule-venue-publishing.md)
+- ~~**JN Venue Transparency (Action Items 5–6)**~~ — CVB process doc being drafted; current-cycle visibility committed, sensitive bid content stays private. See [issue-junior-event-venue-selection-transparency.md](../issues/issue-junior-event-venue-selection-transparency.md)
+- ~~**Website (Action Item 14)**~~ — Eliza Roberts onboarded; Phase 1 cleanup done; historical records in next phase. See [issue-usab-official-website.md](../issues/issue-usab-official-website.md)
 
-- Is the 24/48-hour SLA holding in practice? Any friction or gaps?
-- Where does FAQ development stand — has any content been drafted or published?
-
-### Rankings Automation (Action Item 3)
-
-Rankings are currently produced manually, causing update delays. USAB committed to a formal vendor bidding process (not a volunteer-led build) to automate the system, with a rough target of 4–6 months from April. The community offered to share technical resources and tooling as a reference.
-
-- Have vendor bids been solicited? Any finalists?
-- Is the 4–6 month delivery target still the working estimate?
-
-### Event Scheduling (Action Item 4)
-
-The community asked for JSE and JN schedules to be published approximately one year in advance so families and athletes can plan travel. Justin committed to providing a concrete answer within 30 days — making May 18 the deadline.
-
-- What is USAB's concrete plan and timeline for publishing next season's schedule in advance?
-- If one year in advance isn't achievable, what is the target and what's constraining it?
-
-### Junior Nationals Venue Transparency (Action Items 5–6)
-
-The community had no visibility into how Junior Nationals host clubs and venues are selected. Justin committed to documenting and publishing the CVB bid process used for JN host selection, and to publishing which clubs submitted bids for JSE so future selection cycles are transparent.
-
-- Has the host selection process been documented? Is it published or on a timeline to be?
-- Will bid history for the current JSE cycle be made public?
-
-### HPC Presentations (Action Items 7–8)
+### HPC Presentations (Action Items 7–8) — *no written update; for discussion*
 
 Justin committed to bringing two items to the High Performance Committee within 1–2 weeks of April 18 (target: ~May 2). First, Derek's document and community feedback on the JSE retirement rule and its unintended consequences for internationally active players. Second, a discussion on the junior selection event format and whether the JAG and HPC should collaborate more directly.
 
 - Was the retirement rule feedback presented to the HPC? What was the response?
 - Was the selection event format and JAG–HPC collaboration discussion initiated?
 - Any preliminary signals from the HPC on either item?
-
-### Website (Action Item 14)
-
-New staff support was added to improve the USAB website. Priorities identified were historical records (team results, past champions) and clearer public documentation for athletes, coaches, and tournament directors.
-
-- What has been published or updated since April 18?
 
 ---
 
