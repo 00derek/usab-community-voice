@@ -1,7 +1,7 @@
-# USAB Community Feedback Meeting — May 30, 2026
+# USAB Community Feedback Meeting — May 31, 2026
 ## Proposed Agenda
 
-**Date**: May 30, 2026 (rescheduled from May 16)  
+**Date**: May 31, 2026 (rescheduled from May 16)  
 **Duration**: ~1.5–2 hours  
 **Attendees**: Derek Chang, Justin Rogers, community members
 
@@ -118,4 +118,4 @@ A community-drafted proposal addresses both together: cap crunch events at R64 w
 
 ---
 
-*Questions or additions to the agenda? Contact Derek Chang or reply to this thread before May 30.*
+*Questions or additions to the agenda? Contact Derek Chang or reply to this thread before May 31.*
