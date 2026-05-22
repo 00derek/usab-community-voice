@@ -30,13 +30,21 @@ These gaps affect junior players and their families most directly, but also redu
 
 ## Status
 
-**Current status**: `open`
-**Last updated**: —
+**Current status**: `in progress`
+**Last updated**: 2026-05-21
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
 
-*No response yet. USAB is reviewing community input.*
+### May 21, 2026 — Written Pre-Meeting Update from Justin Rogers
+
+USAB has added dedicated staff capacity for the website and the first phase of cleanup is underway. Historical records (the part most directly tied to the gaps raised in this issue) are explicitly slated for the next phase.
+
+- **New staff**: Eliza Roberts has joined and is coming up to speed on website design, structure, and historical content
+- **Phase 1 (since Apr 18)**: revisions to the layout and content management system, removal of duplicate pages, correction of broken or inactive links
+- **Next phase (timing TBD)**: historical sections — team results, past award recipients (which would cover the Debbie Brown Award, annual athlete award, and Pan Am Junior rosters raised in this issue)
+- Additional work directed at improving clarity and accessibility of public documentation for athletes, coaches, and tournament directors
+- No public changelog or target date for the historical-records phase was included in the update
 
 ## Action Items
 

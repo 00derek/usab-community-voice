@@ -41,11 +41,21 @@ Comparable youth sports organizations (USAV volleyball, USTA junior tennis, US Y
 
 ## Status
 
-**Current status**: `open`
-**Last updated**: 2026-04-18
+**Current status**: `in progress`
+**Last updated**: 2026-05-21
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### May 21, 2026 — Written Pre-Meeting Update from Justin Rogers
+
+The original 30-day commitment (May 18) did not produce a hard published schedule, but Justin reported active venue conversations for JN 2027 and parallel work on a more structured, transparent bid process. The one-year-out goal is unchanged.
+
+- Several venues expressed serious interest in hosting JN 2027 at the close of this year's selection cycle; conversations with those venues are already underway
+- John has explicitly directed staff to announce future events earlier — JN 2027 is the first cycle being run against that direction
+- A revised process is being built: continuing to work with CVBs while also opening direct participation to interested clubs in bidding, with more visibility for members into what is being considered
+- Stated goal remains announcing JN one year out, with the new process designed to be sustainable, transparent, and able to secure the best long-term venues
+- No JSE-specific timeline included in the written update
 
 ### Apr 18, 2026 — Community Feedback Meeting
 

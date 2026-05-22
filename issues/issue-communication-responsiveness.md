@@ -41,11 +41,21 @@ Critical information (rule changes, schedule updates, policy decisions) frequent
 
 ## Status
 
-**Current status**: `open`
-**Last updated**: 2026-04-18
+**Current status**: `in progress`
+**Last updated**: 2026-05-21
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### May 21, 2026 — Written Pre-Meeting Update from Justin Rogers
+
+Justin reported that the 24–48 hour inbox commitment has been in continuous operation for the past month and remains the standing practice. Two FAQ documents are drafted and waiting on internal approval; additional FAQs are queued behind them.
+
+- Justin is personally reviewing all messages to contactus@usabadminton.org daily — responding directly or routing to the appropriate staff member
+- More complex issues may still take longer to fully resolve, but improved responsiveness remains a stated emphasis
+- **Promoter FAQ** drafted and awaiting final approval before publication
+- **Visa Application FAQ for clubs** drafted and awaiting final approval before publication
+- Additional FAQ / process documents in active development to reduce repetitive inquiries
 
 ### Apr 18, 2026 — Community Feedback Meeting
 
