@@ -42,11 +42,21 @@ The junior community has raised this concern repeatedly. Continued non-delivery 
 
 ## Status
 
-**Current status**: `open`
-**Last updated**: 2026-04-18
+**Current status**: `in progress`
+**Last updated**: 2026-05-21
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### May 21, 2026 — Written Pre-Meeting Update from Justin Rogers
+
+USAB is in active vendor review for a membership platform that includes rankings automation. Both candidate vendors have now presented to staff.
+
+- Two vendor groups under evaluation; both proposals bundle rankings automation into a larger membership-platform solution
+- Junior rankings automation remains the priority; moving off the manual process is the immediate driver
+- Because scope extends beyond rankings to full membership-platform integration, timelines are more involved than a standalone rankings build would be
+- Previously discussed 4–6 month delivery target remains the working estimate, dependent on final scope and vendor selection
+- No vendor selected yet; staff is reviewing proposals to determine the right path for the organization
 
 ### Apr 18, 2026 — Community Feedback Meeting
 

@@ -1,7 +1,7 @@
-# USAB Community Feedback Meeting — May 16, 2026
+# USAB Community Feedback Meeting — May 30, 2026
 ## Proposed Agenda
 
-**Date**: May 16, 2026 (tentative — weekday evening)  
+**Date**: May 30, 2026 (rescheduled from May 16)  
 **Duration**: ~1.5–2 hours  
 **Attendees**: Derek Chang, Justin Rogers, community members
 
@@ -34,7 +34,7 @@ Rankings are currently produced manually, causing update delays. USAB committed 
 
 ### Event Scheduling (Action Item 4)
 
-The community asked for JSE and JN schedules to be published approximately one year in advance so families and athletes can plan travel. Justin committed to providing a concrete answer within 30 days — making May 18 the deadline, two days after this meeting.
+The community asked for JSE and JN schedules to be published approximately one year in advance so families and athletes can plan travel. Justin committed to providing a concrete answer within 30 days — making May 18 the deadline.
 
 - What is USAB's concrete plan and timeline for publishing next season's schedule in advance?
 - If one year in advance isn't achievable, what is the target and what's constraining it?
@@ -144,4 +144,4 @@ A community-drafted proposal addresses both together: cap crunch events at R64 w
 
 ---
 
-*Questions or additions to the agenda? Contact Derek Chang or reply to this thread before May 16.*
+*Questions or additions to the agenda? Contact Derek Chang or reply to this thread before May 30.*

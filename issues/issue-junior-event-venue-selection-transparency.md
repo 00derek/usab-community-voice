@@ -36,11 +36,22 @@ This has been a long-standing community grievance. The lack of transparency crea
 
 ## Status
 
-**Current status**: `open`
-**Last updated**: 2026-04-18
+**Current status**: `in progress`
+**Last updated**: 2026-05-21
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### May 21, 2026 — Written Pre-Meeting Update from Justin Rogers
+
+USAB is drafting documentation of the JN host selection / CVB bid process and intends to publish it once finalized. For the current JSE & JN bid cycle, USAB plans to provide more visibility into the process and level of participation, with caveats about sensitive financial / contractual content.
+
+- Transparency improvements remain a stated commitment, balanced against the need to make sound business and operational decisions
+- Documentation of the JN host selection and CVB bid process is being assembled now; will be published once finalized
+- Goal of that documentation: give members a clearer view of the criteria and considerations that go into venue selection
+- For the current JSE & JN bid cycle: USAB plans to share more about the process and level of participation
+- Sensitive financial, contractual, and strategic content in bids will not be released in full — USAB wants to find the right balance between transparency and protecting its negotiating position
+- No published date yet for either the process documentation or the current-cycle bid disclosure
 
 ### Apr 18, 2026 — Community Feedback Meeting
 
