@@ -39,11 +39,53 @@ Any format change also creates tradeoffs. Reintroducing a field cap with round-r
 
 ## Status
 
-**Current status**: `open`
-**Last updated**: 2026-04-18
+**Current status**: `in progress`
+**Last updated**: 2026-05-22
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### Apr 21–26, 2026 — HPC Email Thread (Justin Rogers ↔ Jamie Subandhi)
+
+Justin Rogers forwarded the JAG / community feedback on selection event format to John Ruger and HPC members (Justin Rogers, Paula Lynn Cao Hok, Eva Lee, Yuko Kawasaki) on **Apr 21, 2026**, including the full Issue / Context / Options / Open Questions content of this document. John Ruger replied the same day: "Excellent discussion." Jamie Subandhi (HPC) responded substantively on **Apr 26, 2026** with a proposed framework — summarized below.
+
+**Jamie's framing:**
+- Concerns about selection format are reasonable; when national representation is at stake, the process should give as complete a picture of athlete readiness and strength as possible.
+- Rankings-based or multi-result systems may help capture performance over time and reduce how much depends on one draw or one weekend.
+- Several questions (match quality data, current seeding procedures, venue logistics, authority for policy modification) require USAB / on-site input to fully answer.
+
+**Proposal: Phased Rankings-Based Junior Selection Model for PAJC and WJC**
+
+A phased shift to a rankings-based selection model for USA junior teams to the Pan Am Junior Championships (PAJC) and BWF World Junior Championships (WJC), intended to improve transparency and prepare athletes for the rankings-based international pathway.
+
+- **Non-Olympic years (2027, 2029, 2030, 2031)**: Entry into the Junior Selection Event would be limited to athletes / pairs meeting published USA Junior National Ranking thresholds and minimum activity requirements. JSE still happens, but only ranking-qualified entrants. Team positions then determined from that qualified field using pre-published procedures, tie-breakers, and duplicate rules.
+- **Olympic years (2028, 2032)**: No separate Junior Selection Event. Teams selected directly from applicable ranking lists on a published selection date, using a defined ranking window and clear duplicate / replacement / eligibility rules. Mirrors Olympic qualification structure.
+
+**Rationale:**
+- Olympic qualification is ranking-driven (e.g., Race to Paris); BWF World Ranking determines seeding and qualification for major international events.
+- Junior pathway gradually reflecting this structure helps athletes / families understand that international advancement is built through consistency, strategic tournament planning, and repeated performance.
+- Comparable federations using ranking-based selection: Badminton Canada (Junior Event Selection Criteria; merit-based national junior entry); Badminton Wales (WJC selection panel uses domestic + sanctioned international results over a defined period); Badminton England (published junior selection policies).
+
+**Anticipated benefits:**
+- Greater transparency for families — pathway, thresholds, and cut lines can be tracked year-round via published criteria
+- Better alignment with Olympic / international structures
+- Stronger preparation for senior international competition
+- Reduced disputes over single-event interpretation
+- Consistency across PAJC and WJC selection pathways
+
+**Acknowledged concerns / tradeoffs:**
+- Increased financial burden from more tournament travel — mitigated by counting only best ~6 results in a window (e.g., Jul 15 – Apr 6) plus a minimum-activity floor (e.g., 3 tournaments)
+- Regional access disparities for athletes far from sanctioned events
+- Loss of late-bloomer opportunity (rankings reflect prior performance, not current form)
+- Reduced direct observation by officials / coaches of intangibles (mental toughness, sportsmanship)
+- Strategic gaming (avoiding tough draws to protect rankings)
+- Complexity / communication burden for newer families
+- Reduced JSE participation; loss of the open national event
+- Implementation friction — cultural adaptation, infrastructure, communication
+
+**Recommendation:** USAB could consider this as a framework for further discussion. A working group would finalize ranking thresholds, minimum activity requirements, duplicate rules, replacement procedures, and communication plan.
+
+**Status**: framework on the HPC's table for discussion; not adopted; no working group formed yet. The proposal is broader than this issue (also relates to ranking-update reliability and seeding inputs).
 
 ### Apr 18, 2026 — Community Feedback Meeting
 

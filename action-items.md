@@ -1,7 +1,7 @@
 # USAB Action Items Tracker
 
 **Meeting date**: 2026-04-18  
-**Last updated**: 2026-05-21 (Justin Rogers written pre-meeting update)  
+**Last updated**: 2026-05-22 (HPC email thread surfaced; #7 and #8 → in progress)  
 **Status values**: `pending` · `in progress` · `done`
 
 ---
@@ -14,8 +14,8 @@
 | 4 | Follow up with staff on concrete timeline for publishing JSE and JN schedule one year in advance | [Advance Schedule & Venue Publishing](issues/issue-advance-schedule-venue-publishing.md) | High | Easy | Justin Rogers | May 18, 2026 (30 days) | in progress |
 | 5 | Document and publish the process used to select Junior Nationals hosts (CVB bid process) | [Junior Venue Selection Transparency](issues/issue-junior-event-venue-selection-transparency.md) | High | Easy | Justin Rogers | TBD | in progress |
 | 6 | Publish which clubs submitted bids for JSE (for future selection cycles) | [Junior Venue Selection Transparency](issues/issue-junior-event-venue-selection-transparency.md) | High | Easy | Justin Rogers | Next JSE cycle | in progress |
-| 7 | Present retirement rule feedback and Derek's document to the HPC | [JSE Retirement Rule](issues/issue-jse-retirement-rule-unintended-consequences.md) | High | Medium | Justin Rogers | May 2, 2026 (1–2 wks) | pending |
-| 8 | Present junior selection event format discussion to HPC; explore JAG–HPC collaboration | [JSE Selection Event Format](issues/issue-junior-selection-event-format.md) | Medium | Hard | Justin Rogers | May 2, 2026 (1–2 wks) | pending |
+| 7 | Present retirement rule feedback and Derek's document to the HPC | [JSE Retirement Rule](issues/issue-jse-retirement-rule-unintended-consequences.md) | High | Medium | Justin Rogers | May 2, 2026 (1–2 wks) | in progress |
+| 8 | Present junior selection event format discussion to HPC; explore JAG–HPC collaboration | [JSE Selection Event Format](issues/issue-junior-selection-event-format.md) | Medium | Hard | Justin Rogers | May 2, 2026 (1–2 wks) | in progress |
 | 9 | Explore incorporating world junior and adult rankings as seeding input for JSE | [Junior Ranking Points & Seeding](issues/issue-junior-ranking-points-and-seeding.md) | Medium | Hard | HPC / Justin Rogers | TBD | pending |
 | 10 | Schedule monthly community–USAB feedback meetings; next meeting May 16, 2026 | [Governance Transparency](issues/issue-usab-governance-transparency.md) | High | Medium | Justin Rogers | May 16, 2026 | in progress |
 | 11 | Explore financial implications of renting large club facilities vs convention centers for JN | [Financial Sustainability](issues/issue-financial-sustainability-membership-hosting-officiating.md) | High | Hard | Justin Rogers / Mary | TBD | pending |
@@ -42,3 +42,11 @@ Ahead of the May 31 community meeting, Justin sent written status updates coveri
 - **#14**: Continuing — Eliza Roberts onboarded; layout / CMS / duplicate pages / broken links addressed; historical records slated for next phase
 
 No update yet on Action Items #7 (retirement rule to HPC), #8 (selection event format / JAG–HPC), or #15 (junior development stakeholder group).
+
+### 2026-05-22 — HPC email thread surfaced
+An email thread from Apr 21–26, 2026 was shared with the community, confirming that Action Items #7 and #8 have moved past the "present to HPC" milestone:
+
+- **#7**: pending → **in progress** — Justin Rogers forwarded the full JAG / community feedback on the retirement penalty rule to John Ruger and HPC members (Paula Lynn Cao Hok, Eva Lee, Yuko Kawasaki) on Apr 21. Jamie Subandhi responded substantively on Apr 26, supporting exploration of differentiating main draw vs. consolation and tying the issue to a broader need to strengthen policy review processes. No HPC decision yet.
+- **#8**: pending → **in progress** — Same email surfaced the selection event format discussion. Jamie's Apr 26 response proposed a **Phased Rankings-Based Junior Selection Model for PAJC and WJC** (rankings-based JSE entry in non-Olympic years; rankings-only selection with no JSE in Olympic years 2028 / 2032). On the table for HPC discussion; no working group formed yet.
+
+Action Item #15 (junior development stakeholder group) still has no update.
