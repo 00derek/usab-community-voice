@@ -41,11 +41,25 @@ Beyond the specific rule, this raises a governance question: a policy with signi
 
 ## Status
 
-**Current status**: `open`
-**Last updated**: 2026-04-18
+**Current status**: `in progress`
+**Last updated**: 2026-05-22
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### Apr 21–26, 2026 — HPC Email Thread (Justin Rogers ↔ Jamie Subandhi)
+
+Justin Rogers forwarded the JAG / community feedback on this issue to John Ruger and HPC members (Justin Rogers, Paula Lynn Cao Hok, Eva Lee, Yuko Kawasaki) on **Apr 21, 2026**, including the full Issue / Context / Options / Open Questions content of this document. John Ruger replied the same day: "Excellent discussion." Jamie Subandhi (HPC) responded substantively on **Apr 26, 2026**.
+
+Jamie's response — key points:
+
+- Acknowledged that the concerns are understandable and that the goal of ensuring athletes compete seriously (rather than engage in non-competitive play) reflects an important principle. The open question is whether the current implementation is achieving that goal or inadvertently encouraging passive participation in consolation rounds.
+- Flagged as worth exploring whether **main draw and consolation should be treated differently** — including whether a consolation draw should exist at all, or whether non-competitive behavior should be addressed directly rather than via the retirement penalty (aligns with Option D in this issue).
+- Framed this as an opportunity to **strengthen how policy changes are reviewed, communicated, and refined over time**, with input from athletes, coaches, clubs, and tournament leaders (aligns with Option C).
+- Provided comparative context — different federations use different mechanisms: tennis uses escalating financial penalties for pattern behavior; some badminton federations use withdrawal fees paired with all-event withdrawal policies; BWF focuses on pattern-based enforcement. The question is not which approach is "right," but which principles best serve USAB's specific goals and community context.
+- Noted that several of the open questions require access to data and governance details that USAB / on-site officials are better positioned to answer (e.g., match quality data from 2026 JSE, current seeding procedures, authority structures for policy modification).
+
+**Status**: feedback formally on the HPC's table; no decision yet; no specific commitment to a review process, suspension, or modification. Open for continued discussion.
 
 ### Apr 18, 2026 — Community Feedback Meeting
 
