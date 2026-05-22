@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/derek/.claude/projects/**)",
+      "Read(//Users/derek/.claude/projects/-Users-derek-repo-claude-cowork-usab/**)",
+      "Bash(gws sheets:*)",
+      "Bash(gws drive:*)"
+    ]
+  }
+}
