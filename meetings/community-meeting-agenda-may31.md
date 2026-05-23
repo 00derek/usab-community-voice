@@ -16,9 +16,9 @@
 
 ## 2. Action Item Status Review (10 min)
 
-Justin sent a written pre-meeting update on May 21 covering Action Items 1–6 and 14. Those are **not for live discussion** unless someone has a specific follow-up — full responses are in the linked issue docs and the [community summary](#). The only live item in this section is HPC Presentations.
+Most of the April 18 commitments have been addressed in writing ahead of the meeting. The list below is for awareness only — **not for live discussion** unless someone has a specific follow-up. Full content is in the linked issue docs.
 
-### ✓ Addressed in May 21 written update (no discussion needed)
+### ✓ Addressed in May 21 written update from Justin (no discussion needed)
 
 - ~~**Communication (Action Items 1–2)**~~ — inbox SLA holding; Promoter FAQ + Visa FAQ drafted, awaiting approval. See [issue-communication-responsiveness.md](../issues/issue-communication-responsiveness.md)
 - ~~**Rankings Automation (Action Item 3)**~~ — two vendors presented; scope now full membership platform; 4–6 month target still general goal. See [issue-junior-ranking-update-delays.md](../issues/issue-junior-ranking-update-delays.md)
@@ -26,13 +26,13 @@ Justin sent a written pre-meeting update on May 21 covering Action Items 1–6 a
 - ~~**JN Venue Transparency (Action Items 5–6)**~~ — CVB process doc being drafted; current-cycle visibility committed, sensitive bid content stays private. See [issue-junior-event-venue-selection-transparency.md](../issues/issue-junior-event-venue-selection-transparency.md)
 - ~~**Website (Action Item 14)**~~ — Eliza Roberts onboarded; Phase 1 cleanup done; historical records in next phase. See [issue-usab-official-website.md](../issues/issue-usab-official-website.md)
 
-### HPC Presentations (Action Items 7–8) — *no written update; for discussion*
+### ✓ Addressed in Apr 21–26 HPC email thread (light discussion only)
 
-Justin committed to bringing two items to the High Performance Committee within 1–2 weeks of April 18 (target: ~May 2). First, Derek's document and community feedback on the JSE retirement rule and its unintended consequences for internationally active players. Second, a discussion on the junior selection event format and whether the JAG and HPC should collaborate more directly.
+- ~~**HPC Presentations (Action Items 7–8)**~~ — Justin forwarded the full JAG / community feedback to John Ruger + HPC on Apr 21. Jamie Subandhi (HPC) responded Apr 26: supports differentiating main vs. consolation draws on the retirement rule, and proposed a **phased rankings-based selection model for PAJC / WJC** (rankings-gated JSE in non-Olympic years; rankings-only with no JSE in 2028 / 2032). No HPC decision yet. See [issue-jse-retirement-rule-unintended-consequences.md](../issues/issue-jse-retirement-rule-unintended-consequences.md) and [issue-junior-selection-event-format.md](../issues/issue-junior-selection-event-format.md).
 
-- Was the retirement rule feedback presented to the HPC? What was the response?
-- Was the selection event format and JAG–HPC collaboration discussion initiated?
-- Any preliminary signals from the HPC on either item?
+Brief at the meeting:
+- Is there a next step / timeline for the HPC to formally discuss or decide?
+- Does the JAG want to respond to Jamie's proposed model before that?
 
 ---
 
