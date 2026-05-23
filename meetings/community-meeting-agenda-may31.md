@@ -14,7 +14,22 @@
 
 ---
 
-## 2. Action Item Status Review (10 min)
+## 2. 2026–27 Junior Tournament Schedule Coordination (10 min)
+
+Cora (JAG) has started the **2026–27 junior tournament schedule** — initially focused on ORC dates, with placeholders for the SoCal region and other junior tournament types to be added. **Deadline for clubs to submit 2026 junior tournaments: June 1, 2026.** Michele and Eleen are already working on SoCal scheduling.
+
+Shared sheet: [2026–27 Junior Tournament Schedule](https://docs.google.com/spreadsheets/d/1EQhNvUfv7R1Dk7kIHG5Fk_vvERh_V-0b/edit?usp=sharing&ouid=105805182342691682567&rtpof=true&sd=true)
+
+Things to confirm at the meeting:
+
+- **June 1 deadline awareness** — every region's host clubs should know to submit by Sunday, June 1. Who's responsible for surfacing this to host clubs that aren't already plugged in?
+- **Site inspections** — prospective host clubs needing a site inspection should request via **TOAG** in advance. This also answers an open question in the new venue-standards issue.
+- **Process improvement track** — Cora is restarting the deadline / process-improvement work she previously proposed in the 2025 JAG deck, in collaboration with Justin. Anyone who wants to weigh in should connect with Cora.
+- **Governance reminder** — JAG is advisory (no voting power); any schedule / percentage / format change proposal needs committee voting and has to mobilize *before* the new season starts. This applies to the [ORC reform proposal](../issues/orc-and-ranking-reform/) and Jamie's rankings-based selection model as well — confirm the path to a vote and the cutoff date.
+
+---
+
+## 3. Action Item Status Review (10 min)
 
 Most of the April 18 commitments have been addressed in writing ahead of the meeting. The list below is for awareness only — **not for live discussion** unless someone has a specific follow-up. Full content is in the linked issue docs.
 
@@ -36,7 +51,7 @@ Brief at the meeting:
 
 ---
 
-## 3. New Topics: First Discussion (35 min)
+## 4. New Topics: First Discussion (35 min)
 
 These items were not covered at the April 18 meeting. The goal for each is to establish shared understanding and agree on a next action — not to resolve anything final at this meeting.
 
@@ -81,7 +96,7 @@ Host clubs report long delays in receiving their share of revenue after sanction
 
 ---
 
-## 4. Junior Development Follow-Up (10 min)
+## 5. Junior Development Follow-Up (10 min)
 
 At the April 18 meeting, USAB reaffirmed that the goal of the junior program is developing athletes for international success (Olympic and Pan Am levels). The current selection structure — event format, who qualifies, how they're seeded — was flagged as needing reassessment given that younger players are now competing internationally and development pathways are shifting. A broader stakeholder discussion was proposed to revisit this, involving parents, volunteers, and athletes — not just USAB staff and the HPC.
 
@@ -93,7 +108,7 @@ This agenda item is a status check on that process:
 
 ---
 
-## 5. ORC Format & Ranking Reform Proposal (15 min)
+## 6. ORC Format & Ranking Reform Proposal (15 min)
 
 The ORC format and ranking system have two coupled problems. First, a format problem: the current R128 single-elimination draw at crunch events (BS U13/U15/U17, XD U13/U15) compresses 7 rounds into 3 days, producing 7–9 matches per day for multi-event players — an attrition contest that results in injuries and withdrawals. Second, a ranking problem: ORC is worth 50% of JN while OLC and CRC are worth only 15%, creating intense pressure for every ranking-conscious player to travel to ORC regardless of distance or readiness, which is why ORC fields swell to ~700 entries and the format breaks down.
 
@@ -111,13 +126,13 @@ A community-drafted proposal addresses both together: cap crunch events at R64 w
 
 ---
 
-## 6. Open Community Questions (5 min)
+## 7. Open Community Questions (5 min)
 
 - Anything not on the agenda that the community wants to raise
 
 ---
 
-## 7. Wrap-Up & Next Steps (5 min)
+## 8. Wrap-Up & Next Steps (5 min)
 
 - Confirm updated action items and owners
 - Set next meeting date (tentative: June 2026)
