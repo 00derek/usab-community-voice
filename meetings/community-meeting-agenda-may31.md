@@ -36,9 +36,9 @@ Justin committed to bringing two items to the High Performance Committee within 
 
 ---
 
-## 3. New Topics: First Discussion (25 min)
+## 3. New Topics: First Discussion (35 min)
 
-These three items were not covered at the April 18 meeting. The goal for each is to establish shared understanding and agree on a next action — not to resolve anything final at this meeting.
+These items were not covered at the April 18 meeting. The goal for each is to establish shared understanding and agree on a next action — not to resolve anything final at this meeting.
 
 ### New 15-Point Rule (BWF)
 
@@ -61,6 +61,23 @@ Given the match load that juniors carry at ORC and JSE events — particularly t
 - What baseline first-aid or physio coverage is currently required at USAB-sanctioned events?
 - Are those standards sufficient given the load on junior athletes, particularly U13/U15?
 - Who has authority over setting and enforcing these standards — USAB, event directors, or BWF?
+
+### Tournament Venue Standards & Late Changes — Midwest ORC 2026 as trigger
+
+The 2026 Midwest ORC was split across two locations late in the planning cycle, with one of the substitute venues being a high school gym. The community has three connected concerns: the late communication, whether the substitute venue meets standards expected of a sanctioned event, and the precedent this sets if any club can substitute a non-purpose-built venue at short notice. Full write-up: [issue-tournament-venue-standards-and-late-changes.md](../issues/issue-tournament-venue-standards-and-late-changes.md)
+
+- What led to the Midwest ORC 2026 venue split, and when was the decision made?
+- Are there published venue standards for sanctioned events? Is there a venue-change approval process?
+- What does USAB do to prevent this from becoming a precedent that any club can rely on?
+
+### Post-Tournament Fund Disbursement Delays
+
+Host clubs report long delays in receiving their share of revenue after sanctioned tournaments. USBA (Livermore) has yet to receive its disbursement from the 2025 Adult Nationals as of May 2026. Beyond this specific case, the community wants to understand whether there is a published timeline, accounting process, or point of contact for post-event reconciliation. Full write-up: [issue-post-tournament-fund-disbursement.md](../issues/issue-post-tournament-fund-disbursement.md)
+
+- What is the current standard timeline from event end to host club disbursement?
+- For the 2025 Adult Nationals / USBA disbursement specifically — what is the blocker and the resolution date?
+- Are there other host clubs with outstanding disbursements from the last 24 months?
+- Is there a designated point of contact at USAB for disbursement questions?
 
 ---
 
