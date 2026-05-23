@@ -54,6 +54,12 @@ The ORC's 3-day format starting from a round of 128 results in some players sche
 ### [Financial Sustainability — Membership, Hosting, and Officiating](issue-financial-sustainability-membership-hosting-officiating.md)
 The financial model underpinning USAB-sanctioned badminton is under strain across multiple groups: families face rising membership costs without visible service improvements; host clubs absorb a 30% USAB revenue cut, with JSE hosting adding a ~$20,000 bidding commitment that reduces the club's net revenue share and effectively excludes smaller clubs from bidding; and umpires receive a $40/day stipend that does not cover their actual costs of travel, membership, and Safe Sport certification. Without a corporate sponsorship strategy, all of these costs stay within the community. Options include a transparent financial review, a revised revenue sharing model, improved official compensation, and a dedicated corporate sponsorship program.
 
+### [Tournament Venue Standards and Late Changes](issue-tournament-venue-standards-and-late-changes.md)
+USAB-sanctioned tournaments do not appear to have published venue standards or a venue-change approval process. The 2026 Midwest ORC was split across two locations late in the planning cycle, with one of the substitute venues being a high school gym — raising three connected concerns: late communication, whether the substitute meets standards expected of a sanctioned event, and the precedent it sets if any club can substitute a non-purpose-built venue at short notice. Options include publishing per-tier facility standards, requiring USAB sign-off on late venue changes, and defining a communication protocol for venue updates.
+
+### [Post-Tournament Fund Disbursement Delays](issue-post-tournament-fund-disbursement.md)
+Host clubs report long delays in receiving their revenue share after USAB-sanctioned tournaments — USBA in Livermore has yet to receive its disbursement from the 2025 Adult Nationals as of May 2026. Slow disbursement strains club cash flow and deters future bidding, compounding the cost concerns flagged in the financial sustainability issue. Options include publishing a post-event disbursement SLA, sending host clubs a written accounting statement after each event, and auditing the current outstanding queue.
+
 ---
 
 ## Companion Proposals

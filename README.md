@@ -35,6 +35,11 @@ Submissions are reviewed by maintainers, grouped by theme, and incorporated into
 
 Recent updates to this repository, most recent first. Each entry links to the merged pull request.
 
+### 2026-05-22 — Add tournament venue standards and post-tournament disbursement issues ([PR #16](https://github.com/00derek/usab-community-voice/pull/16))
+- **[Tournament Venue Standards and Late Changes](issues/issue-tournament-venue-standards-and-late-changes.md)** — new issue triggered by the 2026 Midwest ORC venue split (one substitute is a high school gym). Captures the late-change, venue-adequacy, and precedent concerns; outlines per-tier facility standards, change-approval workflow, and a communication protocol as options.
+- **[Post-Tournament Fund Disbursement Delays](issues/issue-post-tournament-fund-disbursement.md)** — new issue triggered by USBA (Livermore) still awaiting its disbursement from the 2025 Adult Nationals as of May 2026. Frames the problem as operational timeliness, distinct from the percentage-split concern in the financial sustainability issue.
+- **Agenda** — both items added to section 3 (New Topics) of the May 31 agenda; section time bumped from 25 → 35 min.
+
 ### 2026-05-22 — Capture Apr 21–26 HPC email thread on Action Items #7 and #8 ([PR #14](https://github.com/00derek/usab-community-voice/pull/14))
 - **[JSE Retirement Rule](issues/issue-jse-retirement-rule-unintended-consequences.md)** — added USAB Response section summarizing Justin Rogers' Apr 21 forward of the JAG / community feedback to John Ruger and HPC members, and Jamie Subandhi's Apr 26 reply. Jamie supports exploring differentiating main draw vs. consolation and framed the issue as an opportunity to strengthen policy review. Status `open → in progress`.
 - **[Junior Selection Event Format](issues/issue-junior-selection-event-format.md)** — added USAB Response section capturing Jamie's proposed **Phased Rankings-Based Junior Selection Model for PAJC / WJC**: rankings-gated entry into JSE in non-Olympic years (2027/2029/2030/2031); rankings-only with no JSE in Olympic years (2028/2032). Full rationale, anticipated benefits, and acknowledged tradeoffs included. Status `open → in progress`.
