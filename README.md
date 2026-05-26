@@ -35,6 +35,13 @@ Submissions are reviewed by maintainers, grouped by theme, and incorporated into
 
 Recent updates to this repository, most recent first. Each entry links to the merged pull request.
 
+### 2026-05-26 — Restructure May 31 agenda around HPC items (PR pending)
+- **[May 31 agenda](meetings/community-meeting-agenda-may31.md)** — reorganized into Part A (HPC / selection & format decisions, ~60 min) and Part B (USAB operations, ~30 min) to front-load items HPC needs to weigh in on and surface shared dependencies.
+- New consolidated **§2 Governance Path & Vote Cutoff** — the "which body votes / by when" question was previously asked three times (old §2 governance reminder, §3 HPC presentations, §6 ORC reform); now answered once and referenced from §3–§7.
+- Merged Jamie's PAJC/WJC selection proposal (old §3) with the broader stakeholder discussion from old §5 into a single **§4 Selection Model + Broader Selection Structure**, framing Jamie's proposal as an input to the stakeholder group rather than a parallel HPC track. Action Item #9 (rankings as seeding input) folded in via the shared rankings-trust dependency.
+- **§6 15-Point Rule** moved out of the operational bucket and into Part A, framed as a junior international-readiness question for HPC, not just a domestic rule-adoption timing question.
+- Old §2 (2026–27 junior schedule) now §7, stripped of governance content (handled in §2). Old §6 (ORC reform) now §5, with the authority question removed (handled in §2). Old §4 operational items (USAB reset, medical, venue standards, disbursement) consolidated under §9 in Part B.
+
 ### 2026-05-22 — Add tournament venue standards and post-tournament disbursement issues ([PR #16](https://github.com/00derek/usab-community-voice/pull/16))
 - **[Tournament Venue Standards and Late Changes](issues/issue-tournament-venue-standards-and-late-changes.md)** — new issue triggered by the 2026 Midwest ORC venue split (one substitute is a high school gym). Captures the late-change, venue-adequacy, and precedent concerns; outlines per-tier facility standards, change-approval workflow, and a communication protocol as options.
 - **[Post-Tournament Fund Disbursement Delays](issues/issue-post-tournament-fund-disbursement.md)** — new issue triggered by USBA (Livermore) still awaiting its disbursement from the 2025 Adult Nationals as of May 2026. Frames the problem as operational timeliness, distinct from the percentage-split concern in the financial sustainability issue.

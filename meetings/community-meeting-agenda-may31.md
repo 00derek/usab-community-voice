@@ -1,8 +1,8 @@
 # USAB Community Feedback Meeting — May 31, 2026
 ## Proposed Agenda
 
-**Date**: May 31, 2026 (rescheduled from May 16)  
-**Duration**: ~1.5–2 hours  
+**Date**: May 31, 2026 (rescheduled from May 16)
+**Duration**: ~1.5–2 hours
 **Attendees**: Derek Chang, Justin Rogers, community members
 
 ---
@@ -10,13 +10,79 @@
 ## 1. Welcome & Housekeeping (5 min)
 
 - Confirm note-taker
-- Brief overview of agenda
+- Brief overview of agenda — note the two-part structure: HPC / selection & format decisions first, USAB operations second
+- Flag the shared dependencies that cut across Part A: governance / vote path (§2), and trustworthy rankings (§4, §5, AI #9)
 
 ---
 
-## 2. 2026–27 Junior Tournament Schedule Coordination (10 min)
+# Part A — HPC / Selection & Format Decisions (~60 min)
 
-Cora (JAG) has started the **2026–27 junior tournament schedule** — initially focused on ORC dates, with placeholders for the SoCal region and other junior tournament types to be added. **Deadline for clubs to submit 2026 junior tournaments: June 1, 2026.** Michele and Eleen are already working on SoCal scheduling.
+## 2. Governance Path & Vote Cutoff (5 min)
+
+JAG is advisory and has no voting power. Multiple proposals on this agenda (Jamie's rankings-based selection model in §4, the ORC reform proposal in §5, the 15-point rule adoption in §6) need committee voting and must mobilize *before* the new season starts. Resolving the governance question once, up front, lets §3–§7 reference the same answer instead of re-litigating it.
+
+- Which body has authority for each proposal type — HPC, TOAG, or board? (selection model → HPC; format / ranking weights → HPC or TOAG; domestic rule adoption → ?)
+- What is the cutoff date for a vote to take effect before the 2026–27 season starts?
+- Who owns surfacing each proposal to the relevant body, and by when?
+
+---
+
+## 3. JSE Retirement Rule (5 min)
+
+Justin forwarded the full JAG / community feedback to John Ruger + HPC on Apr 21. Jamie Subandhi (HPC) responded Apr 26 supporting exploration of differentiating main draw vs. consolation on the retirement rule. No HPC decision yet. See [issue-jse-retirement-rule-unintended-consequences.md](../issues/issue-jse-retirement-rule-unintended-consequences.md).
+
+- Is there a next step / timeline for HPC to formally discuss or decide?
+- Does the JAG want to submit a position before that?
+
+---
+
+## 4. Selection Model for PAJC / WJC + Broader Selection Structure (15 min)
+
+Two overlapping conversations need to be reconciled here, not run as parallel tracks:
+
+1. **Jamie's specific proposal** (Apr 26) — a phased rankings-based selection model for PAJC / WJC: rankings-gated JSE in non-Olympic years, rankings-only with no JSE in 2028 / 2032. See [issue-junior-selection-event-format.md](../issues/issue-junior-selection-event-format.md).
+2. **Broader stakeholder discussion** committed at the April 18 meeting — revisit the junior selection structure (event format, qualification, seeding) with parents, volunteers, and athletes, not just USAB staff + HPC. *(Action Item 15.)*
+
+Both depend on rankings being trustworthy enough to drive selection — the same dependency that makes Action Item 9 (world junior/adult rankings as JSE seeding input) and Action Item 3 (membership platform / rankings automation) load-bearing for everything in this section.
+
+- Frame: is Jamie's proposal an input *to* the broader stakeholder group, or a parallel HPC track? Recommend the former.
+- Has Justin Rogers identified the stakeholder group and set a meeting date? If not, what's blocking it, and can we agree on a deadline to set one?
+- What questions should we frame for that group ahead of time (what should the selection event achieve, who should it serve, how should it balance development vs. competitive filtering)?
+- Does the JAG want to submit a position on Jamie's model before the broader group convenes?
+- Status of AI #9 — rankings as seeding input — and how it ties into the rankings-trust dependency above.
+
+---
+
+## 5. ORC Format & Ranking Reform Proposal (20 min)
+
+The ORC format and ranking system have two coupled problems. **Format**: the current R128 single-elimination draw at crunch events (BS U13/U15/U17, XD U13/U15) compresses 7 rounds into 3 days, producing 7–9 matches per day for multi-event players — an attrition contest that results in injuries and withdrawals. **Ranking**: ORC is worth 50% of JN while OLC and CRC are worth only 15%, creating intense pressure for every ranking-conscious player to travel to ORC regardless of distance or readiness, which is why ORC fields swell to ~700 entries and the format breaks down.
+
+A community-drafted proposal addresses both together: cap crunch events at R64 with a parallel B-flight (no 4th day needed), drop the CRC tier, bump OLC from 15% to 20% of JN, keep ORC A-flight at 50%, and keep the best-4 sum counting model unchanged. Phase 1 is a single-region, single-event pilot. The full spec and concerns document are in the repository under [`issues/orc-and-ranking-reform/`](../issues/orc-and-ranking-reform/).
+
+- Has USAB or HPC had a chance to review the proposal?
+- Any concerns or objections the community should address before it goes to HPC?
+- Three open questions that need USAB input before Phase 1 can move (authority question moved to §2):
+  - Does current registration/seeding software support parallel dual brackets?
+  - Which region and event is best positioned for the pilot, and what season does Phase 1 land in?
+  - Should the edge-case seeding workstream (BWF tour ranking, playing-up) start in parallel with Phase 1 or after?
+
+**Proposed next action**: HPC or TOAG makes a go/no-go decision on opening Phase 1, with a target date for that decision (use the cutoff from §2).
+
+---
+
+## 6. New 15-Point Rule (BWF) — Domestic Adoption Timing (10 min)
+
+BWF has adopted a new 15-point scoring format. The community is familiar with the rule itself. The open question is how and when USAB will apply it domestically — and this matters for HPC because U.S. juniors going to PAJC / WJC need to be match-ready in the 15-point format, not just rule-aware.
+
+- When will USAB start using the 15-point rule at domestic events (ORC, JSE, JN, club tournaments)?
+- Does USAB have discretion over the adoption timeline, or is there a mandatory cutover date from BWF?
+- If there is discretion, what does HPC recommend for ensuring juniors competing internationally have enough domestic reps in the new format before PAJC / WJC?
+
+---
+
+## 7. 2026–27 Junior Tournament Schedule Coordination (5 min)
+
+Cora (JAG) has started the **2026–27 junior tournament schedule** — initially focused on ORC dates, with placeholders for the SoCal region and other junior tournament types to be added. **Deadline for clubs to submit 2026 junior tournaments: June 1, 2026.** Michele and Eleen are already working on SoCal scheduling. *(Governance / vote-path aspects of schedule changes are covered in §2.)*
 
 Shared sheet: [2026–27 Junior Tournament Schedule](https://docs.google.com/spreadsheets/d/1EQhNvUfv7R1Dk7kIHG5Fk_vvERh_V-0b/edit?usp=sharing&ouid=105805182342691682567&rtpof=true&sd=true)
 
@@ -25,13 +91,14 @@ Things to confirm at the meeting:
 - **June 1 deadline awareness** — every region's host clubs should know to submit by Sunday, June 1. Who's responsible for surfacing this to host clubs that aren't already plugged in?
 - **Site inspections** — prospective host clubs needing a site inspection should request via **TOAG** in advance. This also answers an open question in the new venue-standards issue.
 - **Process improvement track** — Cora is restarting the deadline / process-improvement work she previously proposed in the 2025 JAG deck, in collaboration with Justin. Anyone who wants to weigh in should connect with Cora.
-- **Governance reminder** — JAG is advisory (no voting power); any schedule / percentage / format change proposal needs committee voting and has to mobilize *before* the new season starts. This applies to the [ORC reform proposal](../issues/orc-and-ranking-reform/) and Jamie's rankings-based selection model as well — confirm the path to a vote and the cutoff date.
 
 ---
 
-## 3. Action Item Status Review (10 min)
+# Part B — USAB Operations (~30 min)
 
-Most of the April 18 commitments have been addressed in writing ahead of the meeting. The list below is for awareness only — **not for live discussion** unless someone has a specific follow-up. Full content is in the linked issue docs.
+## 8. Action Item Status Review (5 min)
+
+Most of the April 18 commitments have been addressed in writing ahead of the meeting. The list below is for awareness only — **not for live discussion** unless someone has a specific follow-up. Full content is in the linked issue docs. (HPC-facing action items #7–#8 have been pulled into Part A §3 and §4.)
 
 ### ✓ Addressed in May 21 written update from Justin (no discussion needed)
 
@@ -41,26 +108,11 @@ Most of the April 18 commitments have been addressed in writing ahead of the mee
 - ~~**JN Venue Transparency (Action Items 5–6)**~~ — CVB process doc being drafted; current-cycle visibility committed, sensitive bid content stays private. See [issue-junior-event-venue-selection-transparency.md](../issues/issue-junior-event-venue-selection-transparency.md)
 - ~~**Website (Action Item 14)**~~ — Eliza Roberts onboarded; Phase 1 cleanup done; historical records in next phase. See [issue-usab-official-website.md](../issues/issue-usab-official-website.md)
 
-### ✓ Addressed in Apr 21–26 HPC email thread (light discussion only)
-
-- ~~**HPC Presentations (Action Items 7–8)**~~ — Justin forwarded the full JAG / community feedback to John Ruger + HPC on Apr 21. Jamie Subandhi (HPC) responded Apr 26: supports differentiating main vs. consolation draws on the retirement rule, and proposed a **phased rankings-based selection model for PAJC / WJC** (rankings-gated JSE in non-Olympic years; rankings-only with no JSE in 2028 / 2032). No HPC decision yet. See [issue-jse-retirement-rule-unintended-consequences.md](../issues/issue-jse-retirement-rule-unintended-consequences.md) and [issue-junior-selection-event-format.md](../issues/issue-junior-selection-event-format.md).
-
-Brief at the meeting:
-- Is there a next step / timeline for the HPC to formally discuss or decide?
-- Does the JAG want to respond to Jamie's proposed model before that?
-
 ---
 
-## 4. New Topics: First Discussion (35 min)
+## 9. New Operational Topics (25 min)
 
 These items were not covered at the April 18 meeting. The goal for each is to establish shared understanding and agree on a next action — not to resolve anything final at this meeting.
-
-### New 15-Point Rule (BWF)
-
-BWF has adopted a new 15-point scoring format. The community is familiar with the rule itself. The open question is how and when USAB will apply it domestically.
-
-- When will USAB start using the 15-point rule at domestic events (ORC, JSE, JN, club tournaments)?
-- Does USAB have discretion over the adoption timeline, or is there a mandatory cutover date from BWF?
 
 ### USAB Reset Plan: Relationship with USOPC and BWF
 
@@ -71,7 +123,7 @@ The community is aware that USAB has a reset plan for its relationship with USOP
 
 ### On-Site Medical & Physio Standards
 
-Given the match load that juniors carry at ORC and JSE events — particularly the 7–9 match/day problem in crunch events — the community wants to understand what medical coverage is currently in place and whether it is adequate.
+Given the match load that juniors carry at ORC and JSE events — particularly the 7–9 match/day problem discussed in §5 — the community wants to understand what medical coverage is currently in place and whether it is adequate.
 
 - What baseline first-aid or physio coverage is currently required at USAB-sanctioned events?
 - Are those standards sufficient given the load on junior athletes, particularly U13/U15?
@@ -96,43 +148,13 @@ Host clubs report long delays in receiving their share of revenue after sanction
 
 ---
 
-## 5. Junior Development Follow-Up (10 min)
-
-At the April 18 meeting, USAB reaffirmed that the goal of the junior program is developing athletes for international success (Olympic and Pan Am levels). The current selection structure — event format, who qualifies, how they're seeded — was flagged as needing reassessment given that younger players are now competing internationally and development pathways are shifting. A broader stakeholder discussion was proposed to revisit this, involving parents, volunteers, and athletes — not just USAB staff and the HPC.
-
-This agenda item is a status check on that process:
-
-- Has Justin Rogers identified the stakeholder group and set a meeting date? *(Action Item 15)*
-- If not, what's blocking it — and can we agree on a deadline to set one?
-- Are there specific questions we want to frame for that group ahead of time (e.g., what should the selection event achieve, who should it serve, how should it balance development vs. competitive filtering)?
-
----
-
-## 6. ORC Format & Ranking Reform Proposal (15 min)
-
-The ORC format and ranking system have two coupled problems. First, a format problem: the current R128 single-elimination draw at crunch events (BS U13/U15/U17, XD U13/U15) compresses 7 rounds into 3 days, producing 7–9 matches per day for multi-event players — an attrition contest that results in injuries and withdrawals. Second, a ranking problem: ORC is worth 50% of JN while OLC and CRC are worth only 15%, creating intense pressure for every ranking-conscious player to travel to ORC regardless of distance or readiness, which is why ORC fields swell to ~700 entries and the format breaks down.
-
-A community-drafted proposal addresses both together: cap crunch events at R64 with a parallel B-flight (no 4th day needed), drop the CRC tier, bump OLC from 15% to 20% of JN, keep ORC A-flight at 50%, and keep the best-4 sum counting model unchanged. Phase 1 is a single-region, single-event pilot. The full spec and concerns document are in the repository.
-
-- Has USAB or HPC had a chance to review the proposal?
-- Any concerns or objections the community should address before it goes to HPC?
-- Four open questions that need USAB input before Phase 1 can move:
-  - Which body has authority to approve tier reweighting and format changes (HPC, TOAG, board)?
-  - Does current registration/seeding software support parallel dual brackets?
-  - Which region and event is best positioned for the pilot, and what season does Phase 1 land in?
-  - Should the edge-case seeding workstream (BWF tour ranking, playing-up) start in parallel with Phase 1 or after?
-
-**Proposed next action**: HPC or TOAG makes a go/no-go decision on opening Phase 1, with a target date for that decision.
-
----
-
-## 7. Open Community Questions (5 min)
+## 10. Open Community Questions (5 min)
 
 - Anything not on the agenda that the community wants to raise
 
 ---
 
-## 8. Wrap-Up & Next Steps (5 min)
+## 11. Wrap-Up & Next Steps (5 min)
 
 - Confirm updated action items and owners
 - Set next meeting date (tentative: June 2026)
@@ -141,12 +163,12 @@ A community-drafted proposal addresses both together: cap crunch events at R64 w
 
 ## Reference: Outstanding Action Items Not Yet Due
 
-| # | Action | Owner | Target |
-|---|---|---|---|
-| 9 | Explore world junior/adult rankings as seeding input for JSE | HPC / Justin Rogers | TBD |
-| 11 | Analyze financial implications: club facilities vs convention centers for JN | Justin Rogers / Mary | TBD |
-| 16 | Continue Club Locker evaluation; explore alternative membership systems | USA Badminton | TBD |
-| 17 | Make engineering resources available to USAB and vendors as needed | Community | Ongoing |
+| # | Action | Owner | Target | Discussed in |
+|---|---|---|---|---|
+| 9 | Explore world junior/adult rankings as seeding input for JSE | HPC / Justin Rogers | TBD | §4 |
+| 11 | Analyze financial implications: club facilities vs convention centers for JN | Justin Rogers / Mary | TBD | — |
+| 16 | Continue Club Locker evaluation; explore alternative membership systems | USA Badminton | TBD | §4 (rankings-trust dependency) |
+| 17 | Make engineering resources available to USAB and vendors as needed | Community | Ongoing | — |
 
 ---
 
