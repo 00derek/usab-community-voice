@@ -48,13 +48,17 @@ These three concerns share a common root cause: there does not appear to be a pu
 
 ## Status
 
-**Current status**: `open`
-**Last updated**: 2026-05-22
+**Current status**: `in progress`
+**Last updated**: 2026-05-31
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
 
-*No response yet. To be raised at the May 31, 2026 community meeting.*
+### May 31, 2026 — Community Feedback Meeting
+
+Discussed in the context of the Midwest ORC 2026 split and broader concerns about late venue changes, **parent concerns regarding split venues and travel logistics**, and the tension between facility quality and regional realities. Group themes: safety and technical standards remain top priorities; international competition environments vary significantly and adaptability is part of athlete preparation; **site inspections should be requested via TOAG in advance**; timelines and expectations around venue approval and change communication need to be clearer. The specific Midwest ORC 2026 questions (what led to the split, when was the decision made, was there a facility review) and the broader open question of whether USAB maintains written venue standards remain unanswered.
+
+See [community-meeting-summary-may31.md §7](../meetings/community-meeting-summary-may31.md#7-facility-standards--site-inspections).
 
 ## Action Items
 

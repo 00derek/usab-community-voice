@@ -69,13 +69,17 @@ Full design including point tables, worked examples, match-count comparisons, an
 
 ## Status
 
-**Current status**: `community-proposal-drafted`
-**Last updated**: 2026-05-01
+**Current status**: `working-group-forming`
+**Last updated**: 2026-05-31
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
 
-*No response yet. USAB is reviewing community input.*
+### May 31, 2026 — Community Feedback Meeting
+
+The meeting did not have time to review the community-drafted proposal in depth, but the group agreed to **stand up a working group as soon as possible** to start the conversation in parallel with the other structural tracks rather than wait for the next full meeting. Community members and stakeholders are encouraged to review the proposal ahead of the first working-group session: [`orc-and-ranking-reform/`](./orc-and-ranking-reform/). One unresolved prerequisite for moving the Phase 1 pilot: which body has authority over tier reweighting and format changes (HPC, TOAG, or board) — answering this is the working group's first task. Justin Rogers to identify the accountable body.
+
+See [community-meeting-summary-may31.md §3](../meetings/community-meeting-summary-may31.md#3-orc-format--ranking-reform--working-group-forming-asap).
 
 ## Action Items
 

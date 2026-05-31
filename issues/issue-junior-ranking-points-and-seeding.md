@@ -66,11 +66,17 @@ Full design including point tables, worked examples, and rollout plan is at [`or
 
 ## Status
 
-**Current status**: `community-proposal-drafted`
-**Last updated**: 2026-05-01
+**Current status**: `working-group-forming`
+**Last updated**: 2026-05-31
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### May 31, 2026 — Community Feedback Meeting
+
+Touched on as part of both the broader selection-structure discussion and the ORC format & ranking reform topic. Incorporating **BWF Junior Ranking points** into USA Junior Rankings was raised again as a way to address the ranking-trust dependency that the selection-model work depends on (ties to AI #9). The ORC tier-reweighting elements of the community proposal (OLC 15% → 20%, drop CRC, keep ORC at 50%) will be picked up by the ORC working group (forming ASAP). The seeding edge-case workstream — BWF-experienced players, playing-up cases — remains deferred to a separate workstream as noted in the community proposal.
+
+See [community-meeting-summary-may31.md §2](../meetings/community-meeting-summary-may31.md#2-junior-selection-model--tournament-structure--working-group-forming) and [§3](../meetings/community-meeting-summary-may31.md#3-orc-format--ranking-reform--working-group-forming-asap).
 
 ### Apr 18, 2026 — Community Feedback Meeting
 

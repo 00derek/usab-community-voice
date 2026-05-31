@@ -43,12 +43,16 @@ Beyond player welfare, there are organizational risks: without a documented medi
 ## Status
 
 **Current status**: `open`
-**Last updated**: —
+**Last updated**: 2026-05-31
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
 
-*No response yet. USAB is reviewing community input.*
+### May 31, 2026 — Community Feedback Meeting
+
+Scoped onto the agenda but **not discussed live** due to time. Carried forward to the next community meeting. The triggering context — junior match load at ORC / JSE (7–9 matches/day for multi-event players at crunch events) — is being addressed structurally in the ORC format working group (§3 of the meeting), but the underlying medical-coverage policy question (baseline first-aid / physio coverage at sanctioned events, who has authority over the standard) remains open.
+
+See [community-meeting-summary-may31.md §10](../meetings/community-meeting-summary-may31.md#10-items-carried-over-without-live-discussion).
 
 ## Action Items
 

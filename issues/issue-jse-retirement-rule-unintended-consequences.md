@@ -42,10 +42,16 @@ Beyond the specific rule, this raises a governance question: a policy with signi
 ## Status
 
 **Current status**: `in progress`
-**Last updated**: 2026-05-22
+**Last updated**: 2026-05-31
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### May 31, 2026 — Community Feedback Meeting
+
+Discussed with Jamie Subandhi (HPC) present. The group framed the tradeoff as athlete development, sportsmanship, and international preparation standards — each pulling in a slightly different direction. Jamie confirmed the rule aligns with BWF international standards (athletes withdrawing from one event may not continue competing in others) and that the intent is athlete accountability and elite-competition preparation. The community surfaced the over-entry / strategic-withdrawal incentive and noted that U13/U15/U17 athletes traditionally compete in three events, so blanket enforcement disproportionately penalizes a normal developmental pattern. **Preliminary consensus**: separate treatment for Pan Am Junior Selection vs. World Junior Selection — stricter retirement enforcement for U19 WJC, greater flexibility for younger PAJC age groups. A working group is forming to evaluate U19 enforcement standards, consolation participation expectations, and athlete code of conduct implications. Derek and Jamie to co-draft proposed revisions.
+
+See [community-meeting-summary-may31.md §1](../meetings/community-meeting-summary-may31.md#1-jse-retirement-rule--working-group-forming).
 
 ### Apr 21–26, 2026 — HPC Email Thread (Justin Rogers ↔ Jamie Subandhi)
 
