@@ -35,7 +35,7 @@ Submissions are reviewed by maintainers, grouped by theme, and incorporated into
 
 Recent updates to this repository, most recent first. Each entry links to the merged pull request.
 
-### 2026-05-31 — May 31 community meeting summary + issue updates (PR pending)
+### 2026-05-31 — May 31 community meeting summary + issue updates ([PR #20](https://github.com/00derek/usab-community-voice/pull/20))
 
 Published the [May 31 meeting summary](meetings/community-meeting-summary-may31.md) and propagated outcomes back into the affected issue docs.
 
