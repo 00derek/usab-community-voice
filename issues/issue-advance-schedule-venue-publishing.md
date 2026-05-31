@@ -42,10 +42,16 @@ Comparable youth sports organizations (USAV volleyball, USTA junior tennis, US Y
 ## Status
 
 **Current status**: `in progress`
-**Last updated**: 2026-05-21
+**Last updated**: 2026-05-31
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### May 31, 2026 — Community Feedback Meeting
+
+Cora reported most regions have submitted preliminary 2026–27 junior tournament schedules. The **June 1, 2026 deadline** for clubs to submit 2026 junior tournaments was reconfirmed. The group reiterated the need for earlier publication of tournament calendars and clearer operational timelines and responsibilities. Cora's process-improvement work — earlier publication of calendars, prospectuses, host assignments, and referee assignments; standardized operational timelines; better TOAG / host club / referee / office-staff coordination — is being developed in collaboration with Justin and Mary. Full proposal: [Tournament Operations Process Improvements doc](https://docs.google.com/document/d/1IGlwxD_9RxGnl8Lnxvoon5uzq6GZ44Ds/edit?usp=sharing&ouid=110141002800854609385&rtpof=true&sd=true). Shared schedule: [2026–27 Junior Tournament Schedule](https://docs.google.com/spreadsheets/d/1EQhNvUfv7R1Dk7kIHG5Fk_vvERh_V-0b/edit?usp=sharing&ouid=105805182342691682567&rtpof=true&sd=true).
+
+See [community-meeting-summary-may31.md §5](../meetings/community-meeting-summary-may31.md#5-junior-tournament-schedule-planning) and [§6](../meetings/community-meeting-summary-may31.md#6-tournament-operations--process-improvements).
 
 ### May 21, 2026 — Written Pre-Meeting Update from Justin Rogers
 

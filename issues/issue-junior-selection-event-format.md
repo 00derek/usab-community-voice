@@ -40,10 +40,16 @@ Any format change also creates tradeoffs. Reintroducing a field cap with round-r
 ## Status
 
 **Current status**: `in progress`
-**Last updated**: 2026-05-22
+**Last updated**: 2026-05-31
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
+
+### May 31, 2026 — Community Feedback Meeting
+
+This was the longest discussion of the meeting. The group reconciled Jamie's phased rankings-based proposal (above) with the broader structural rethink committed at the April 18 meeting (Action Item 15) and agreed they are **not parallel tracks** — Jamie's proposal should be an input to the broader stakeholder review, not run alongside it. Major concerns reaffirmed: USA rankings may not reflect true strength because internationally active juniors accumulate few domestic points; seeded athletes sometimes lose early due to ranking inaccuracies; current systems may disadvantage internationally active players. Suggestions in play: incorporate BWF Junior Ranking points into USA Junior Rankings (ties to AI #9); revisit pool play structures; consider **separate World Junior and Pan Am Junior selection events** rather than a single combined event; restrict consolation to placement-ranking purposes only. A working group is forming — JAG + HPC + technical officials + parents + tournament organizers. Derek, Yi, Jamie, and Justin to help coordinate. Everything in this section depends on rankings being trustworthy (AI #3).
+
+See [community-meeting-summary-may31.md §2](../meetings/community-meeting-summary-may31.md#2-junior-selection-model--tournament-structure--working-group-forming).
 
 ### Apr 21–26, 2026 — HPC Email Thread (Justin Rogers ↔ Jamie Subandhi)
 

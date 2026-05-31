@@ -47,13 +47,22 @@ Hosting a USAB-sanctioned event is already a significant financial commitment fo
 
 ## Status
 
-**Current status**: `open`
-**Last updated**: 2026-05-22
+**Current status**: `partially-addressed`
+**Last updated**: 2026-05-31
 **Community feedback**: [Submit feedback](https://docs.google.com/forms/d/e/1FAIpQLScrp_rzg7bhIJdpnF74Te7dnxWacTYk8plZI045A96DvILNgQ/viewform)
 
 ## USAB Response
 
-*No response yet. To be raised at the May 31, 2026 community meeting.*
+### May 31, 2026 — Community Feedback Meeting
+
+**Partially addressed** by Cora's tournament operations process-improvement proposal, which includes a **30-day post-event payment processing standard** (see [Tournament Operations Process Improvements doc](https://docs.google.com/document/d/1IGlwxD_9RxGnl8Lnxvoon5uzq6GZ44Ds/edit?usp=sharing&ouid=110141002800854609385&rtpof=true&sd=true)). This directly addresses Option A in the Potential Options section (publish a post-event disbursement SLA), though it is not yet adopted policy — it forms part of the broader operations workflow being refined by Cora in collaboration with Justin and Mary.
+
+**Still outstanding** and carried forward to the next meeting:
+- The **2025 Adult Nationals / USBA Livermore** specific blocker and resolution date
+- Whether other host clubs have outstanding disbursements from the last 24 months
+- Designated point of contact at USAB for disbursement questions
+
+See [community-meeting-summary-may31.md §6](../meetings/community-meeting-summary-may31.md#6-tournament-operations--process-improvements) and [§10](../meetings/community-meeting-summary-may31.md#10-items-carried-over-without-live-discussion).
 
 ## Action Items
 

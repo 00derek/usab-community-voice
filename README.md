@@ -26,7 +26,7 @@ Submissions are reviewed by maintainers, grouped by theme, and incorporated into
 
 | Date | Summary / Agenda |
 |------|------------------|
-| May 31, 2026 | [Community Feedback Meeting — agenda](meetings/community-meeting-agenda-may31.md) |
+| May 31, 2026 | [Community Feedback Meeting — summary](meetings/community-meeting-summary-may31.md) · [agenda](meetings/community-meeting-agenda-may31.md) |
 | April 18, 2026 | [Community Feedback Meeting — summary](meetings/community-meeting-summary-apr18.md) |
 
 ---
@@ -34,6 +34,17 @@ Submissions are reviewed by maintainers, grouped by theme, and incorporated into
 ## Changelog
 
 Recent updates to this repository, most recent first. Each entry links to the merged pull request.
+
+### 2026-05-31 — May 31 community meeting summary + issue updates (PR pending)
+
+Published the [May 31 meeting summary](meetings/community-meeting-summary-may31.md) and propagated outcomes back into the affected issue docs.
+
+- **Meeting summary** — full record of the May 31 community feedback meeting: agenda items, working-group decisions, off-agenda topics (BWF Junior International Series hosting; awards & recognition), action items, and items carried forward.
+- **Working groups forming** — [JSE retirement rule](issues/issue-jse-retirement-rule-unintended-consequences.md) (U19 vs. PAJC differentiation), [junior selection structure](issues/issue-junior-selection-event-format.md) (broader stakeholder review with Jamie's rankings proposal as input), [ORC format & ranking reform](issues/issue-orc-format-match-load-and-tournament-length.md) (stand up ASAP; first task: identify accountable body), and 15-point scoring.
+- **Partial resolution** — [post-tournament fund disbursement](issues/issue-post-tournament-fund-disbursement.md) partially addressed by Cora's 30-day payment processing proposal; 2025 Adult Nationals / USBA blocker still open. Status → `partially-addressed`.
+- **Operations track** — Cora's [Tournament Operations Process Improvements doc](https://docs.google.com/document/d/1IGlwxD_9RxGnl8Lnxvoon5uzq6GZ44Ds/edit?usp=sharing&ouid=110141002800854609385&rtpof=true&sd=true) linked from [advance schedule & venue publishing](issues/issue-advance-schedule-venue-publishing.md); June 1, 2026 club-submission deadline reconfirmed.
+- **Facility standards** — TOAG identified as the site-inspection request path; [tournament venue standards](issues/issue-tournament-venue-standards-and-late-changes.md) → `in progress`. Midwest ORC 2026 specifics still open.
+- **Carried forward** — USAB↔USOPC/BWF reset plan, [on-site medical & physio standards](issues/issue-on-site-medical-physio-standards.md), and the specific Adult Nationals disbursement blocker move to the next meeting.
 
 ### 2026-05-26 — May 31 agenda: restructure around HPC items ([PR #18](https://github.com/00derek/usab-community-voice/pull/18))
 - Reorganized into **Part A** (HPC / selection & format, ~55 min) and **Part B** (USAB operations, ~30 min).
