@@ -1,6 +1,6 @@
 # USAB Community Feedback Meeting — May 31, 2026
 
-**Attendees**: Derek Chang (chair), Cora, Justin Rogers, Jamie Subandhi (HPC), Michelle, CK, Yi, Shannon, John
+**Attendees**: Derek Chang, Cora, Justin Rogers, Jamie Subandhi (HPC), Michelle, CK, Yi, Shannon, John
 
 **Purpose**: Work through the HPC / selection & format track (Part A) and the USAB operations track (Part B) from the [May 31 agenda](community-meeting-agenda-may31.md), confirm accountable bodies, and stand up working groups for items that need deeper review before formal recommendations.
 
