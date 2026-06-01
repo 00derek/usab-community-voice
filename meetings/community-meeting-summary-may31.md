@@ -113,7 +113,6 @@ Process improvements being developed by Cora (in collaboration with Justin and M
 - Standardized operational timelines and host responsibilities
 - Improved coordination between host clubs, TOAG, referees, and USAB office staff
 
-Shared sheet: [2026–27 Junior Tournament Schedule](https://docs.google.com/spreadsheets/d/1EQhNvUfv7R1Dk7kIHG5Fk_vvERh_V-0b/edit?usp=sharing&ouid=105805182342691682567&rtpof=true&sd=true)
 
 ---
 
